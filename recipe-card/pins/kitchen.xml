@@ -5,7 +5,7 @@
   <link>https://simpletoolshop.com/recipe-card/</link>
   <description>Cups, spoons, mL, grams, oven temperatures, and how to halve or double a recipe, with free printable charts.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 18 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 19 Nov 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://simpletoolshop.com/recipe-card/pins/kitchen.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>How to Halve a Recipe: Half of 3/4 Cup, 1/3 Cup, 1 Tbsp</title>
@@ -78,6 +78,15 @@
     <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
     <enclosure url="https://simpletoolshop.com/recipe-card/pins/one-and-a-half-recipe.png" length="78054" type="image/png"/>
     <media:content url="https://simpletoolshop.com/recipe-card/pins/one-and-a-half-recipe.png" medium="image" type="image/png" width="1000" height="1500"/>
+  </item>
+  <item>
+    <title>Free Printable Kitchen Conversion &amp; Recipe Scaling Chart (PDF)</title>
+    <link>https://simpletoolshop.com/recipe-card/kitchen-conversion-chart/?utm_source=pinterest&amp;utm_medium=pin&amp;utm_campaign=kitchen-chart-printable</link>
+    <description>A one-page printable chart for the fridge or a cupboard door: cups, tablespoons, and teaspoons to fluid ounces and mL, halving, thirding, and doubling amounts, ounces to grams, and oven temperatures from 250 to 475°F. Free PDF, no sign-up.</description>
+    <guid isPermaLink="false">rc-pin-kitchen-chart-printable</guid>
+    <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
+    <enclosure url="https://simpletoolshop.com/recipe-card/pins/kitchen-chart-printable.png" length="224412" type="image/png"/>
+    <media:content url="https://simpletoolshop.com/recipe-card/pins/kitchen-chart-printable.png" medium="image" type="image/png" width="1000" height="1500"/>
   </item>
 </channel>
 </rss>
