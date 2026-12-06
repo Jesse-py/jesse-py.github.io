@@ -5,3 +5,4 @@ Sitemap: https://simpletoolshop.com/sitemap.xml
 Sitemap: https://simpletoolshop.com/simple-money-sheets/sitemap.xml
 Sitemap: https://simpletoolshop.com/diy-project-calculators/sitemap.xml
 Sitemap: https://simpletoolshop.com/landscape-material-calculator/sitemap.xml
+Sitemap: https://simpletoolshop.com/austin-permit-digest/sitemap.xml
