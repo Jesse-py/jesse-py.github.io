@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LabelTally: Labels and Barcodes from Google Sheets</title>
+<meta name="description" content="Print address, product and asset labels with barcodes or QR codes from the rows of a Google Sheet. Free for 50 labels at a time.">
+<link rel="canonical" href="https://simpletoolshop.com/labeltally/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simple Tool Shop">
+<meta property="og:title" content="LabelTally: Labels and Barcodes from Google Sheets">
+<meta property="og:description" content="Print address, product and asset labels with barcodes or QR codes from the rows of a Google Sheet. Free for 50 labels at a time.">
+<meta property="og:url" content="https://simpletoolshop.com/labeltally/">
+<meta property="og:image" content="https://simpletoolshop.com/labeltally/window.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Simple Tool Shop", "item": "https://simpletoolshop.com/"}, {"@type": "ListItem", "position": 2, "name": "LabelTally", "item": "https://simpletoolshop.com/labeltally/"}]}</script>
+<style>:root{--bg:#f6f5f0;--surface:#fff;--ink:#1b211e;--muted:#58625d;--line:#dfe2da;--accent:#14655a;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#131714;--surface:#1b201d;--ink:#e7ebe7;--muted:#a2aca6;--line:#2d3430;--accent:#6fc4b5;--on:#0f1a14}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}:focus-visible{outline:3px solid #b7791f;outline-offset:2px}.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}header .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-top:12px;padding-bottom:12px}
+header b{display:flex;align-items:center;gap:9px;margin-right:auto}h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:36px 0 12px}h2{font-size:1.3rem;margin:34px 0 8px}
+.lead{font-size:1.12rem;color:var(--muted)}.btn{display:inline-block;background:var(--accent);color:var(--on);padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px}img{max-width:100%;height:auto}figure{margin:24px 0}figure img{border:1px solid var(--line);border-radius:8px;display:block}figcaption,footer{color:var(--muted);font-size:.9rem}
+li{margin:5px 0}footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px}</style>
+</head>
+<body>
+<header><div class="wrap"><b><img src="/labeltally/icon-128.png" alt="" width="32" height="32">LabelTally</b><a href="/labeltally/">Home</a><a href="/labeltally/privacy/">Privacy</a><a href="/labeltally/terms/">Terms</a></div></header>
+<main class="wrap">
+<h1>Print labels and barcodes from your Google Sheets&trade; rows</h1>
+<p class="lead">LabelTally is an add-on that turns each row of the open sheet into a label: the text you choose, and a barcode or QR code if you want one. Pick a label size, check the preview, print.</p>
+<p class="box">LabelTally isn't in the Google Workspace Marketplace yet. This page is ready for when it is.</p>
+<figure><img src="/labeltally/window.png" alt="The LabelTally window: label size, text and barcode choices on the left, a page of 30 product labels with barcodes on the right" width="1620" height="1020"><figcaption>The LabelTally window with made-up products.</figcaption></figure>
+<h2>What it prints</h2>
+<ul>
+<li><b>Barcodes:</b> Code 128, Code 39, UPC-A, EAN-13, EAN-8 and QR codes.</li>
+<li><b>Letter sheets:</b> 30, 20, 10, 6 or 80 labels per sheet (Avery 5160, 5161, 5163, 5164 and 5167 sizes).</li>
+<li><b>A4 sheets:</b> 21 or 14 labels per sheet (Avery L7160 and L7163 sizes).</li>
+<li><b>Label printers:</b> 4 x 6 in, 2-1/4 x 1-1/4 in, 2 x 1 in, or your own size in inches or millimeters.</li>
+</ul>
+<h2>How to use it</h2>
+<ol>
+<li>Put column names in row 1 (Item, Price, SKU) and one item per row below.</li>
+<li>Open <b>Extensions &gt; LabelTally &gt; Make labels</b>.</li>
+<li>Choose the label size, click the columns you want printed, and pick the barcode type and its column.</li>
+<li>Set the number of copies, or take it from a quantity column. To finish a part-used sheet, set the label to start at.</li>
+<li>Print at <b>Actual size</b> or <b>100%</b>. Try one page on plain paper first and hold it against your label sheet.</li>
+</ol>
+<h2>It checks your codes</h2>
+<p>Spreadsheets often drop the zero at the front of a UPC. LabelTally puts it back when the check digit confirms the number. If a row has a wrong check digit or a character the barcode can't hold, that row is left out and listed with its row number and the reason, so you don't print a label that won't scan.</p>
+<p>It makes barcodes from numbers you already have. To sell in stores you need your own UPC or EAN numbers, which come from GS1.</p>
+<h2>Price</h2>
+<p><b>Free:</b> 50 labels at a time, as often as you like, with every size and barcode type.</p>
+<p><b>Paid, $29 a year:</b> up to 5,000 labels at a time. <a href="https://jamccormick.gumroad.com/l/labeltally">Get a license key</a>, then paste it under "Paid plan" in the LabelTally window.</p>
+<h2>Your data</h2>
+<p>LabelTally can open only the sheet you're using it in. Your rows go from Google to your browser, where the labels are drawn. They aren't sent to us or anyone else. Details: <a href="/labeltally/privacy/">privacy policy</a>.</p>
+<h2>Help</h2>
+<p><b>Labels drift down the page?</b> The print window is scaling. Choose Actual size or 100%, not "Fit to page".</p>
+<p><b>A barcode won't scan?</b> Use a larger label, a shorter code, or a QR code. The window warns you when bars get very thin.</p>
+<p><b>Anything else?</b> Email <a href="mailto:jssmccormick@gmail.com">jssmccormick@gmail.com</a>. Please don't send private sheets; a made-up row that shows the problem is enough.</p>
+</main>
+<footer><div class="wrap">LabelTally is made by Jesse McCormick at <a href="/">Simple Tool Shop</a>, with an AI coding tool. Questions: <a href="mailto:jssmccormick@gmail.com">jssmccormick@gmail.com</a>.<br>
+Google Sheets&trade; is a trademark of Google LLC. Avery is a trademark of Avery Products Corporation or its affiliates, named here only to identify label sizes. LabelTally isn't made or endorsed by either company.</div></footer>
+</body>
+</html>
